@@ -1,0 +1,31 @@
+<% case pin_type %>
+<% when "park" %>
+  <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66c.69-2.08 2.96-8.28 11.29-10.29zM3.83 8.48c1.37-1.82 3.34-2.93 5.17-2.42 0 0 .82.19 2-.19 1.18-.38 2.37-1.52 3.42-.89.59.35 1.15 1.24 1.58 1.77.43.53.77.85 1.13 1.27C18.16 8.94 18.97 10 20 10c0-2.76-3.12-5-7-5-3.46 0-6.5 1.93-8 4.48z"/>
+  </svg>
+<% when "landmark" %>
+  <svg class="w-6 h-6 text-yellow-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z"/>
+  </svg>
+<% when "bridge" %>
+  <svg class="w-6 h-6 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M15 8.5h-1V10h1c.28 0 .5-.22.5-.5s-.22-.5-.5-.5zM9 8.5H8c-.28 0-.5.22-.5.5s.22.5.5.5h1V8.5zM19 2L5 16v6h2v-4h10v4h2v-6L19 2zm-8 11.5H9V12h2v1.5zm4 0h-2V12h2v1.5z"/>
+  </svg>
+<% when "temple" %>
+  <svg class="w-6 h-6 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12 2L14.5 6.5L20 7L15.5 11L17 17L12 14.5L7 17L8.5 11L4 7L9.5 6.5L12 2Z"/>
+    <path d="M12 8C10.9 8 10 8.9 10 10S10.9 12 12 12S14 11.1 14 10S13.1 8 12 8Z"/>
+  </svg>
+<% when "market" %>
+  <svg class="w-6 h-6 text-red-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22S9 21.1 9 20S8.1 18 7 18ZM1 2V4H3L6.6 11.59L5.24 14.04C5.09 14.32 5 14.65 5 15C5 16.1 5.9 17 7 17H19V15H7.42C7.28 15 7.17 14.89 7.17 14.75L7.2 14.63L8.1 13H15.55C16.3 13 16.96 12.59 17.3 11.97L20.88 5H5.21L4.27 3H1ZM17 18C15.9 18 15 18.9 15 20S15.9 22 17 22S19 21.1 19 20S18.1 18 17 18Z"/>
+  </svg>
+<% when "museum" %>
+  <svg class="w-6 h-6 text-gray-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12 3L2 12H5V20H19V12H22L12 3ZM12 8.75C12.69 8.75 13.25 9.31 13.25 10S12.69 11.25 12 11.25S10.75 10.69 10.75 10S11.31 8.75 12 8.75ZM7 18V12.5L12 8.5L17 12.5V18H15V14H9V18H7Z"/>
+  </svg>
+<% else %>
+  <svg class="w-6 h-6 text-pink-500" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+  </svg>
+<% end %>

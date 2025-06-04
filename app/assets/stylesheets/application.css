@@ -8,3 +8,59 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+/* Map Container Styles */
+#map {
+    height: 400px !important;
+    width: 100% !important;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+/* Leaflet Map Styles */
+.leaflet-container {
+    z-index: 1 !important;
+    background: #ffffff !important;
+    font-family: inherit !important;
+}
+
+.leaflet-control-container {
+    font-family: inherit !important;
+}
+
+/* Custom Marker Styles */
+.custom-div-icon {
+    background: none !important;
+    border: none !important;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 8px;
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.leaflet-popup-tip {
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom marker animations */
+.custom-div-icon {
+    animation: markerBounce 0.6s ease-out;
+}
+
+@keyframes markerBounce {
+    0% {
+        transform: translateY(-100px) scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        transform: translateY(-20px) scale(1.1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
